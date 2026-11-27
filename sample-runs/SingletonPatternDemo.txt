@@ -1,0 +1,2 @@
+Hello Singleton Class!
+Both references point to the same object: true

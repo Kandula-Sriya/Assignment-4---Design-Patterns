@@ -1,0 +1,132 @@
+JUnit version 4.13.2
+.drawCircle
+.drawRectangle
+.drawSquare
+.getShape
+.meetCriteria
+.meetCriteria
+.meetCriteria
+.meetCriteria
+.meetCriteria
+.pressLeftPedalForTime
+Transitioning from At Rest State to Move Backward - Accelerate State...
+Error: Must press Left Pedal for 5 seconds when in At Rest State. Unable to move.
+.pressRightPedalForTime
+Error: holding the Right Pedal for 1 second(s) is not allowed in At Rest State. Unable to move.
+Error: holding the Right Pedal for 4 second(s) is not allowed in At Rest State. Unable to move.
+.pressLeftPedal
+Error: pressing the Left Pedal 1 time(s) is not allowed in At Rest State. Unable to move.
+Error: pressing the Left Pedal 4 time(s) is not allowed in At Rest State. Unable to move.
+.pressRightPedal
+Transitioning from At Rest State to Move Forward - Accelerate State...
+Error: Can only press Right Pedal once when in At Rest State. Unable to move.
+.pressLeftPedalForTime
+Transitioning from Move Backward - Accelerate State to Move Backward - Constant Speed State...
+Error: In Move Backward - Accelerate State the Left Pedal can only be held for 3 seconds. Unable to move.
+.pressRightPedalForTime
+Error: holding the Right Pedal for 1 second(s) is not allowed in Move Backward - Accelerate State. Unable to move.
+Error: holding the Right Pedal for 4 second(s) is not allowed in Move Backward - Accelerate State. Unable to move.
+.pressLeftPedal
+Transitioning from Move Backward - Accelerate State to Move Backward - Decelerate State...
+Error: In Move Backward - Accelerate State the Left Pedal can only be pressed 2 times. Unable to move.
+.pressRightPedal
+Error: pressing the Right Pedal 1 time(s) is not allowed in Move Backward - Accelerate State. Unable to move.
+Error: pressing the Right Pedal 4 time(s) is not allowed in Move Backward - Accelerate State. Unable to move.
+.pressLeftPedalForTime
+Transitioning from Move Backward - Constant Speed State to Move Backward - Accelerate State...
+Error: In Move Backward - Constant Speed State the Left Pedal can only be held for 3 seconds. Unable to move.
+.pressRightPedalForTime
+Error: holding the Right Pedal for 1 second(s) is not allowed in Move Backward - Constant Speed State. Unable to move.
+Error: holding the Right Pedal for 4 second(s) is not allowed in Move Backward - Constant Speed State. Unable to move.
+.pressLeftPedal
+Transitioning from Move Backward - Constant Speed State to Move Backward - Decelerate State...
+Error: In Move Backward - Constant Speed State the Left Pedal can only be pressed 1 times. Unable to move.
+.pressRightPedal
+Error: pressing the Right Pedal 1 time(s) is not allowed in Move Backward - Constant Speed State. Unable to move.
+Error: pressing the Right Pedal 4 time(s) is not allowed in Move Backward - Constant Speed State. Unable to move.
+.pressLeftPedalForTime
+Error: holding the Left Pedal for 1 second(s) is not allowed in Move Backward - Decelerate State. Unable to move.
+Error: holding the Left Pedal for 4 second(s) is not allowed in Move Backward - Decelerate State. Unable to move.
+.pressRightPedalForTime
+Error: holding the Right Pedal for 1 second(s) is not allowed in Move Backward - Decelerate State. Unable to move.
+Error: holding the Right Pedal for 4 second(s) is not allowed in Move Backward - Decelerate State. Unable to move.
+.pressLeftPedal
+Transitioning from Move Backward - Decelerate State to Move Backward - Constant Speed State...
+Transitioning from Move Backward - Decelerate State to Move Backward - Accelerate State...
+Transitioning from Move Backward - Decelerate State to At Rest State...
+Error: In Move Backward - Decelerate State the Left Pedal can only be pressed 1 or 2 or 3 times. Unable to move.
+.pressRightPedal
+Error: pressing the Right Pedal 1 time(s) is not allowed in Move Backward - Decelerate State. Unable to move.
+Error: pressing the Right Pedal 4 time(s) is not allowed in Move Backward - Decelerate State. Unable to move.
+.pressLeftPedalForTime
+Error: holding the Left Pedal for 1 second(s) is not allowed in Move Forward - Accelerate State. Unable to move.
+Error: holding the Left Pedal for 4 second(s) is not allowed in Move Forward - Accelerate State. Unable to move.
+.pressRightPedalForTime
+Transitioning from Move Forward - Accelerate State to Move Forward - Constant Speed State...
+Error: In Move Forward - Accelerate State the Right Pedal can only be held for 5 seconds. Unable to move.
+.pressLeftPedal
+Error: pressing the Left Pedal 1 time(s) is not allowed in Move Forward - Accelerate State. Unable to move.
+Error: pressing the Left Pedal 4 time(s) is not allowed in Move Forward - Accelerate State. Unable to move.
+.pressRightPedal
+Transitioning from Move Forward - Accelerate State to Move Forward - Decelerate State...
+Error: In Move Forward - Accelerate State the Right Pedal can only be pressed 2 times. Unable to move.
+.pressLeftPedalForTime
+Error: holding the Left Pedal for 1 second(s) is not allowed in Move Forward - Constant Speed State. Unable to move.
+Error: holding the Left Pedal for 4 second(s) is not allowed in Move Forward - Constant Speed State. Unable to move.
+.pressRightPedalForTime
+Transitioning from Move Forward - Constant Speed State to Move Forward - Decelerate State...
+Transitioning from Move Forward - Constant Speed State to Move Forward - Accelerate State...
+Error: In Move Forward - Constant Speed State the Right Pedal can only be held for 3 or 5 seconds. Unable to move.
+.pressLeftPedal
+Error: pressing the Left Pedal 1 time(s) is not allowed in Move Forward - Constant Speed State. Unable to move.
+Error: pressing the Left Pedal 4 time(s) is not allowed in Move Forward - Constant Speed State. Unable to move.
+.pressRightPedal
+Error: pressing the Right Pedal 1 time(s) is not allowed in Move Forward - Constant Speed State. Unable to move.
+Error: pressing the Right Pedal 4 time(s) is not allowed in Move Forward - Constant Speed State. Unable to move.
+.pressLeftPedalForTime
+Error: holding the Left Pedal for 1 second(s) is not allowed in Move Forward - Decelerate State. Unable to move.
+Error: holding the Left Pedal for 4 second(s) is not allowed in Move Forward - Decelerate State. Unable to move.
+.pressRightPedalForTime
+Transitioning from Move Forward - Decelerate State to Move Forward - Constant Speed State...
+Error: In Move Forward - Decelerate State the Right Pedal can only be held for 3 seconds. Unable to move.
+.pressLeftPedal
+Error: pressing the Left Pedal 1 time(s) is not allowed in Move Forward - Decelerate State. Unable to move.
+Error: pressing the Left Pedal 4 time(s) is not allowed in Move Forward - Decelerate State. Unable to move.
+.pressRightPedal
+Transitioning from Move Forward - Decelerate State to Move Forward - Accelerate State...
+Transitioning from Move Forward - Decelerate State to At Rest State...
+Error: In Move Forward - Decelerate State the Right Pedal can only be pressed 2 or 3 times. Unable to move.
+.getState
+.pressLeftPedalForTime
+Error: Must press Left Pedal for 5 seconds when in At Rest State. Unable to move.
+Transitioning from At Rest State to Move Backward - Accelerate State...
+.pressRightPedalForTime
+Error: holding the Right Pedal for 5 second(s) is not allowed in At Rest State. Unable to move.
+Transitioning from At Rest State to Move Forward - Accelerate State...
+Transitioning from Move Forward - Accelerate State to Move Forward - Constant Speed State...
+.getStateAndSubState
+Transitioning from At Rest State to Move Forward - Accelerate State...
+.pressLeftPedal
+Error: pressing the Left Pedal 1 time(s) is not allowed in At Rest State. Unable to move.
+Transitioning from At Rest State to Move Backward - Accelerate State...
+Transitioning from Move Backward - Accelerate State to Move Backward - Decelerate State...
+Transitioning from Move Backward - Decelerate State to At Rest State...
+.pressRightPedal
+Transitioning from At Rest State to Move Forward - Accelerate State...
+Error: In Move Forward - Accelerate State the Right Pedal can only be pressed 2 times. Unable to move.
+.setState
+.showMessage
+.getInstance
+.getState
+.setState
+.toString
+.doAction
+Player is in start state
+.toString
+.doAction
+Player is in stop state
+
+Time: 0.023
+
+OK (52 tests)
+
